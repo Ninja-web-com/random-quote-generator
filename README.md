@@ -1,2 +1,6 @@
-# random-quote-generator
-Random Quote Generator with beautiful UI - HTML, CSS, JavaScript
+# Random Quote Generator
+
+A beautiful random quote generator built with HTML, CSS and JavaScript.
+
+## How to Run
+Open `index.html` in your browser.
